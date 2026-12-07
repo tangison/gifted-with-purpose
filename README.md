@@ -98,3 +98,11 @@ Vercel keeps every deployment immutable, so rollback is instant from the dashboa
 - Zero cookies, zero analytics, zero third-party requests
 - Security headers including CSP and HSTS, verified on the live site
 - WCAG 2.1 AA: zero axe-core violations across all 14 routes, verified on the live site
+
+---
+
+## Built by Tangison
+
+Website designed and built by [Tangison](https://tangison.com) — Tangison Studio, Windhoek, Namibia.
+
+**Website:** [tangison.com](https://tangison.com) · **Studio:** [studio.tangison.com](https://studio.tangison.com)
